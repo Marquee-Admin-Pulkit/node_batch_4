@@ -179,7 +179,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(247,249,252,.92);backdro
         <p class="desc">${course.description}</p>
             <div class="by"><span class="av" style="background:#3b5bdb">AM</span>${course.instructor}</div>
             <div class="facts"><span class="rate">★ 4.8</span><span>10 lessons</span><span>${course.duration}</span></div>
-            <div class="foot"><span class="price">₹${course.price}<small>₹999</small></span><button class="btn btn-primary enroll" data-name="Python for Beginners">Enroll now</button></div>
+            <div class="foot"><span class="price">₹${course.price}<small>₹999</small></span>    
+            <form action="/enrolluser" method="post">
+              <input type="hidden" name="courseid" value="${course.courseid}">
+              <button type="submit" class="btn btn-primary enroll" data-name="Python for Beginners">Enroll now</button>
+              </form>
+              </div>
           </div>`
           newarticle.innerHTML= string
           perentgrid.appendChild(newarticle)

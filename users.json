@@ -1,14 +1,1 @@
-[
-    {
-        "id": 1,
-        "name": "rajnikant",
-        "email": "rajni@gmail.com",
-        "password": "12345"
-    },
-    {
-        "id": 2,
-        "name": "pulkit upadhyay",
-        "email": "pulkit@gmail.com",
-        "password": "kuchbhi"
-    }
-]
+[{"id":1,"name":"rajnikant","email":"rajni@gmail.com","password":"12345"},{"id":2,"name":"pulkit upadhyay","email":"pulkit@gmail.com","password":"kuchbhi"},{"id":3,"name":"vedant","email":"vedant@gmail.com","password":"$2b$06$zEXljR90vUd3AEGYqrSPf.MdVvrirRJ1LUp3HZpjFrdE3DNVUqKMW"},{"id":4,"name":"snehal","email":"snehal@gmail.com","password":"$2b$06$SkaxgO02vcfpWPyZVjPqQe7N8T5MMUgO.3mwESMK6y.0GqyijkzIy"}]
