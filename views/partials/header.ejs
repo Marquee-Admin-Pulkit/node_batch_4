@@ -1,0 +1,27 @@
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="logo"><i></i>Brightpath</a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About</a>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#team">Team</a>
+    </nav>
+   
+ <%  if(isloggedin){ %>
+    <h1><%= user.name %></h1>
+  <% }else{ %>
+<div class="nav-cta">
+      <a href="#" class="login" style="font-weight:600">Log in</a>
+      <a href="#join" class="btn btn-primary">Sign up free</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  <% } %>
+    
+  
+  
+  
+  </div>
+</header>
